@@ -23,7 +23,7 @@
   />
 </div>
 
-<br/><br/>
+<br/>
 <div align="center">
-  <img src="https://assets.stickers.cloud/packs/32688820-252e-4b67-ba42-e137885b28d6/png/0.png" width="90" alt="chick" />
+  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXJ0emx3NnV5MGp5MnU2azB3aG5rbW1xbndwd3B3M3N0aTBwdm1jZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3og0IPxMM0erATueVW/giphy.gif" width="80" alt="cute chick" />
 </div>
