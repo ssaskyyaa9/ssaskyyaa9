@@ -23,7 +23,6 @@
   />
 </div>
 
-<br/>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Hatching%20Chick.png" width="80" alt="chick" />
+  <img src="./tom-lizard-chase.svg" width="100%" alt="Tom the Lizard chasing chicks" />
 </div>
