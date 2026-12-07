@@ -13,17 +13,32 @@
       <stop stop-color="#FFB5DC"/>
       <stop offset="1" stop-color="#9BDFFF"/>
     </linearGradient>
+    <linearGradient id="platform" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFD3EA"/>
+      <stop offset="1" stop-color="#F08BC7"/>
+    </linearGradient>
     <clipPath id="inside"><rect x="12" y="12" width="826" height="166" rx="25"/></clipPath>
   </defs>
   <style>
-    @keyframes chase { from { transform: translateX(-150px); } to { transform: translateX(900px); } }
-    @keyframes peck { 0%, 35%, 100% { transform: translateY(0) rotate(0); } 48%, 65% { transform: translateY(4px) rotate(12deg); } 78% { transform: translateY(1px) rotate(4deg); } }
-    .runner { animation: chase 11s linear infinite; }
-    .peck-head-one { animation: peck 1.15s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 85%; }
-    .peck-head-two { animation: peck 1.15s ease-in-out .35s infinite; transform-box: fill-box; transform-origin: 50% 85%; }
+    @keyframes parkour {
+      0% { transform: translate(-220px, 0); }
+      34% { transform: translate(168px, 0); }
+      37% { transform: translate(202px, -38px); }
+      41% { transform: translate(248px, -40px); }
+      45% { transform: translate(294px, 0); }
+      51% { transform: translate(362px, 0); }
+      54% { transform: translate(396px, -40px); }
+      58% { transform: translate(442px, -42px); }
+      62% { transform: translate(488px, 0); }
+      68% { transform: translate(556px, 0); }
+      71% { transform: translate(590px, -40px); }
+      75% { transform: translate(636px, -42px); }
+      79% { transform: translate(682px, 0); }
+      100% { transform: translate(920px, 0); }
+    }
+    .runner { animation: parkour 11s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .runner { animation: none; transform: translateX(250px); }
-      .peck-head-one, .peck-head-two { animation: none; }
+      .runner { animation: none; transform: translate(300px, 0); }
     }
   </style>
   <rect x="5" y="5" width="840" height="180" rx="31" fill="url(#frame)"/>
@@ -36,54 +51,60 @@
     <path d="M231 55l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5ZM584 37l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#FF78B7" opacity=".85"/>
     <path d="M12 133c120-14 208 7 321-2 128-10 223-9 339 0 63 5 115-4 166-8v55H12v-45Z" fill="#DDF8E9"/>
     <path d="M12 148c128-10 236 4 366-2 153-8 289-1 460-8v41H12v-31Z" fill="url(#ground)" opacity=".72"/>
+    <!-- Colorful parkour blocks and stepping platforms. -->
+    <g>
+      <rect x="290" y="132" width="35" height="20" rx="5" fill="url(#platform)"/>
+      <path d="M297 132v20M307 132v20M317 132v20" stroke="#FFF5FB" stroke-width="2" opacity=".8"/>
+      <rect x="467" y="119" width="38" height="33" rx="6" fill="#A78BFA"/>
+      <path d="M467 130h38M467 141h38" stroke="#EDE9FE" stroke-width="3" opacity=".85"/>
+      <rect x="652" y="132" width="40" height="20" rx="5" fill="#62D6C5"/>
+      <path d="M661 132v20M672 132v20M683 132v20" stroke="#E6FFFB" stroke-width="2" opacity=".85"/>
+      <path d="M290 128h35M467 115h38M652 128h40" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+      <path d="M350 119h31" stroke="#B88BEF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+      <path d="M553 126h28" stroke="#FF9CCB" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+      <path d="M350 114v10M381 114v10M553 121v10M581 121v10" stroke="#FFFFFF" stroke-width="2" opacity=".8"/>
+      <path d="M279 105l4 7 8 1-6 5 2 8-8-4-7 4 1-8-6-5 8-1 4-7Z" fill="#FFD166"/>
+      <path d="M527 95l3 6 7 1-5 4 1 7-6-3-6 3 1-7-5-4 7-1 3-6Z" fill="#FF8FC5"/>
+      <path d="M715 108l3 6 7 1-5 4 1 7-6-3-6 3 1-7-5-4 7-1 3-6Z" fill="#A78BFA"/>
+    </g>
     <path d="M12 154h826" stroke="#F9A8D4" stroke-width="3" stroke-dasharray="3 13" stroke-linecap="round" opacity=".9"/>
     <g class="runner">
-      <!-- Soft shadows keep the characters grounded. -->
-      <ellipse cx="68" cy="153" rx="37" ry="3" fill="#577A8A" opacity=".16"/>
-      <ellipse cx="145" cy="153" rx="20" ry="2.5" fill="#577A8A" opacity=".14"/>
-      <ellipse cx="190" cy="153" rx="17" ry="2" fill="#577A8A" opacity=".12"/>
-      <!-- A cheerful teal lizard with a long curved tail and bright, friendly eyes. -->
-      <g class="lizard">
-        <path d="M58 132c-13-10-25-11-31-5-5 5 0 12 9 10 5-1 8-4 10-7" fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round"/>
-        <ellipse cx="70" cy="135" rx="31" ry="16" fill="#20C997"/>
-        <path d="M60 135c10-8 25-8 37 0-8 8-26 11-37 0Z" fill="#8DE5C5" opacity=".9"/>
-        <path d="M54 144v8M84 145v7" stroke="#078F72" stroke-width="7" stroke-linecap="round"/>
-        <path d="M62 145v7M93 143v8" stroke="#20C997" stroke-width="6" stroke-linecap="round"/>
-        <path d="M65 124c-5-8-4-17 2-23 6-7 19-9 29-5 9 4 14 12 12 21-2 10-11 16-23 16-8 0-15-3-20-9Z" fill="#31D2A0"/>
-        <ellipse cx="76" cy="99" rx="8" ry="10" fill="#F8FFFD"/>
-        <ellipse cx="94" cy="99" rx="8" ry="10" fill="#F8FFFD"/>
-        <circle cx="78" cy="101" r="3.5" fill="#183044"/>
-        <circle cx="96" cy="101" r="3.5" fill="#183044"/>
-        <path d="M78 115c7 7 17 7 24 0-1 9-6 13-13 13-7 0-11-5-11-13Z" fill="#174C53"/>
-        <path d="M83 122c5 2 10 2 14 0-2 5-5 7-8 7-3 0-5-2-6-7Z" fill="#FF77AE"/>
-        <path d="M80 112c5 3 12 3 18 0" stroke="#087F70" stroke-width="2" stroke-linecap="round"/>
+      <!-- A bouncy little bunny takes on the parkour course. -->
+      <g class="bunny">
+        <path d="M49 133c-13-8-22-6-25 1-2 5 3 9 9 6 4-2 6-4 8-7" fill="none" stroke="#F7A8C9" stroke-width="7" stroke-linecap="round"/>
+        <ellipse cx="70" cy="137" rx="27" ry="14" fill="#FFF8F2"/>
+        <path d="M55 139c9 5 20 5 29 0" stroke="#F4C9D9" stroke-width="3" stroke-linecap="round"/>
+        <path d="M57 146v7M78 146v7" stroke="#F2A5C4" stroke-width="7" stroke-linecap="round"/>
+        <path d="M73 113c-7-12-8-26-3-31 6-4 12 8 13 24M89 106c1-14 8-25 14-22 5 4 0 17-7 27" fill="#FFF8F2" stroke="#F2A5C4" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M75 106c-4-8-4-15-2-18 3 1 6 8 7 16M92 103c2-9 6-15 9-16 2 3-1 10-5 17" fill="#FFB7D2"/>
+        <circle cx="86" cy="112" r="21" fill="#FFF8F2"/>
+        <ellipse cx="75" cy="120" rx="4" ry="2.5" fill="#FFB3C9" opacity=".8"/>
+        <ellipse cx="98" cy="120" rx="4" ry="2.5" fill="#FFB3C9" opacity=".8"/>
+        <circle cx="80" cy="111" r="2.5" fill="#49394A"/>
+        <circle cx="94" cy="111" r="2.5" fill="#49394A"/>
+        <path d="M85 117c2-2 5-2 7 0l-3.5 3-3.5-3Z" fill="#F08AAE"/>
+        <path d="M88 120c-2 4-6 4-8 1M88 120c2 4 6 4 8 1" stroke="#715061" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M73 116l-8-2M73 120l-8 1M101 116l8-2M101 120l8 1" stroke="#D59AAE" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M61 132c5-4 10-4 14 0-4 5-10 5-14 0Z" fill="#F5C4D7"/>
       </g>
-      <!-- The chicks take little, staggered pecks as they look for food. -->
-      <g class="chicken-one" transform="translate(126 116)">
+      <!-- Two tiny chick buddies hop along behind the bunny. -->
+      <g transform="translate(126 116)">
         <ellipse cx="18" cy="25" rx="16" ry="12" fill="#FDE047"/>
-        <path d="M8 27c6 5 16 6 22 1" stroke="#FACC15" stroke-width="2" stroke-linecap="round" opacity=".8"/>
-        <g class="peck-head-one">
-          <circle cx="18" cy="12" r="11" fill="#FEF08A"/>
-          <path d="M14 3 17-3l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
-          <circle cx="22" cy="11" r="2" fill="#172033"/>
-          <path d="m28 14 8 3-8 4" fill="#FB923C"/>
-        </g>
+        <circle cx="18" cy="12" r="11" fill="#FEF08A"/>
+        <path d="M14 3 17-3l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="22" cy="11" r="2" fill="#172033"/>
+        <path d="m28 14 8 3-8 4" fill="#FB923C"/>
         <path d="M12 34v4M23 34v4" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
         <path d="M3 25 0 21M5 30l-5 2" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
       </g>
-      <g class="chicken-two" transform="translate(174 122) scale(.82)">
+      <g transform="translate(174 122) scale(.82)">
         <ellipse cx="18" cy="25" rx="16" ry="12" fill="#FDE047"/>
-        <g class="peck-head-two">
-          <circle cx="18" cy="12" r="11" fill="#FEF08A"/>
-          <path d="M14 3 17-3l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
-          <circle cx="22" cy="11" r="2" fill="#172033"/>
-          <path d="m28 14 8 3-8 4" fill="#FB923C"/>
-        </g>
+        <circle cx="18" cy="12" r="11" fill="#FEF08A"/>
+        <path d="M14 3 17-3l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="22" cy="11" r="2" fill="#172033"/>
+        <path d="m28 14 8 3-8 4" fill="#FB923C"/>
         <path d="M12 34v4M23 34v4" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
       </g>
-      <!-- Tiny crumbs give the pecking motion a clear purpose. -->
-      <circle cx="165" cy="150" r="1.7" fill="#F6B94A"/>
-      <circle cx="169" cy="149" r="1.2" fill="#F6B94A"/>
     </g>
   </g>
   <rect x="5" y="5" width="840" height="180" rx="31" stroke="url(#frame)" stroke-width="2"/>
