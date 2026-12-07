@@ -25,5 +25,5 @@
 
 <br/>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Hatching%20Chick.png" width="50" alt="Hatching Chick" />
+  <img src="https://github.com/ssaskyyaa9/ssaskyyaa9/raw/output/github-contribution-grid-snake.svg" alt="chick path animation" />
 </div>
