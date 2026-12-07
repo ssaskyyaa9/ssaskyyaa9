@@ -24,5 +24,5 @@
 </div>
 
 <div align="center">
-  <img src="./tom-lizard-chase.svg" width="100%" alt="Tom the Lizard chasing chicks" />
+  <img src="https://raw.githubusercontent.com/ssaskyyaa9/ssaskyyaa9/master/tom-lizard-chase.svg" width="100%" alt="Tom the Lizard chasing chicks" />
 </div>
