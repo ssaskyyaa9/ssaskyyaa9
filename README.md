@@ -22,7 +22,3 @@
     width="100%"
   />
 </div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ssaskyyaa9/ssaskyyaa9/main/.github/workflows/tom-lizard-chase.svg" width="100%" alt="Tom the Lizard chasing chicks" />
-</div>
