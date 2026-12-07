@@ -22,3 +22,8 @@
     width="100%"
   />
 </div>
+
+<br/><br/>
+<div align="center">
+  <img src="https://assets.stickers.cloud/packs/32688820-252e-4b67-ba42-e137885b28d6/png/0.png" width="90" alt="chick" />
+</div>
