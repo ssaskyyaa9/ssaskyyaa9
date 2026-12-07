@@ -25,5 +25,5 @@
 
 <br/>
 <div align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXJ0emx3NnV5MGp5MnU2azB3aG5rbW1xbndwd3B3M3N0aTBwdm1jZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3og0IPxMM0erATueVW/giphy.gif" width="80" alt="cute chick" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Hatching%20Chick.png" width="50" alt="Hatching Chick" />
 </div>
