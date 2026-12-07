@@ -1,150 +1,97 @@
-<svg width="850" height="170" viewBox="0 0 850 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="190" viewBox="0 0 850 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="frame" x1="20" y1="10" x2="830" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4FA3"/>
+      <stop offset="0.52" stop-color="#C44DFF"/>
+      <stop offset="1" stop-color="#39C8FF"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="425" y1="20" x2="425" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1FA"/>
+      <stop offset="1" stop-color="#EAF7FF"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="40" y1="142" x2="810" y2="142" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB5DC"/>
+      <stop offset="1" stop-color="#9BDFFF"/>
+    </linearGradient>
+    <clipPath id="inside">
+      <rect x="12" y="12" width="826" height="166" rx="25"/>
+    </clipPath>
+  </defs>
   <style>
-    @keyframes walkAcross {
-      0% { transform: translateX(-140px); }
-      48% { transform: translateX(880px); }
-      50% { transform: translateX(880px) scaleX(-1); }
-      98% { transform: translateX(-140px) scaleX(-1); }
-      100% { transform: translateX(-140px) scaleX(1); }
+    @keyframes chase {
+      from { transform: translateX(-150px); }
+      to { transform: translateX(900px); }
     }
     @keyframes hop {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-7px); }
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
     }
-    .runner-group {
-      animation: walkAcross 14s linear infinite;
+    @keyframes bob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
     }
-    .lizard-hop {
-      animation: hop 0.45s ease-in-out infinite;
-    }
-    .chick1-hop {
-      animation: hop 0.35s ease-in-out infinite;
-    }
-    .chick2-hop {
-      animation: hop 0.35s ease-in-out 0.15s infinite;
+    .runner { animation: chase 11s linear infinite; }
+    .tom { animation: hop .42s ease-in-out infinite; }
+    .chick-one { animation: bob .34s ease-in-out infinite; }
+    .chick-two { animation: bob .34s ease-in-out .16s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .runner, .tom, .chick-one, .chick-two { animation: none; }
+      .runner { transform: translateX(250px); }
     }
   </style>
 
-  
-  
-  <rect x="45" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="65" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="85" y="105" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="105" y="105" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="125" y="105" width="14" height="14" rx="3" fill="#F472B6" />
-  <rect x="145" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="165" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="185" y="105" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="205" y="105" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="225" y="105" width="14" height="14" rx="3" fill="#60A5FA" />
-  <rect x="245" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="265" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="285" y="105" width="14" height="14" rx="3" fill="#F472B6" />
-  <rect x="305" y="105" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="325" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="345" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="365" y="105" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="385" y="105" width="14" height="14" rx="3" fill="#60A5FA" />
-  <rect x="405" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="425" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="445" y="105" width="14" height="14" rx="3" fill="#F472B6" />
-  <rect x="465" y="105" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="485" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="505" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="525" y="105" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="545" y="105" width="14" height="14" rx="3" fill="#60A5FA" />
-  <rect x="565" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="585" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="605" y="105" width="14" height="14" rx="3" fill="#F472B6" />
-  <rect x="625" y="105" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="645" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="665" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="685" y="105" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="705" y="105" width="14" height="14" rx="3" fill="#60A5FA" />
-  <rect x="725" y="105" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="745" y="105" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="765" y="105" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="785" y="105" width="14" height="14" rx="3" fill="#BFDBFE" />
+  <rect x="5" y="5" width="840" height="180" rx="31" fill="url(#frame)"/>
+  <rect x="11" y="11" width="828" height="168" rx="26" fill="white"/>
+  <g clip-path="url(#inside)">
+    <rect x="12" y="12" width="826" height="166" fill="url(#sky)"/>
 
-  
-  <rect x="105" y="125" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="125" y="125" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="145" y="125" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="105" y="145" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="125" y="145" width="14" height="14" rx="3" fill="#F472B6" />
+    <circle cx="106" cy="53" r="18" fill="#FFE17A" opacity=".8"/>
+    <path d="M106 25v-8M106 89v-8M78 53h-8M142 53h-8M86 33l-6-6M132 79l-6-6M126 33l6-6M80 79l6-6" stroke="#FFC94D" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <path d="M685 49l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8ZM755 78l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#C084FC" opacity=".8"/>
+    <path d="M231 55l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5ZM584 37l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#FF78B7" opacity=".85"/>
 
-  <rect x="265" y="125" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="285" y="125" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="305" y="125" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="285" y="145" width="14" height="14" rx="3" fill="#60A5FA" />
-  <rect x="305" y="145" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="325" y="145" width="14" height="14" rx="3" fill="#93C5FD" />
+    <path d="M12 133c120-14 208 7 321-2 128-10 223-9 339 0 63 5 115-4 166-8v55H12v-45Z" fill="#DDF8E9"/>
+    <path d="M12 148c128-10 236 4 366-2 153-8 289-1 460-8v41H12v-31Z" fill="url(#ground)" opacity=".72"/>
+    <path d="M12 154h826" stroke="#F9A8D4" stroke-width="3" stroke-dasharray="3 13" stroke-linecap="round" opacity=".9"/>
 
-  <rect x="465" y="125" width="14" height="14" rx="3" fill="#F472B6" />
-  <rect x="485" y="125" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="485" y="145" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="505" y="145" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="525" y="145" width="14" height="14" rx="3" fill="#FBCFE8" />
+    <g class="runner">
+      <g class="tom" transform="translate(0 82)">
+        <!-- tail and body -->
+        <path d="M25 42C12 42 8 34 15 29c4-3 9 0 12 4" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
+        <rect x="24" y="31" width="31" height="19" rx="8" fill="#34D399"/>
+        <rect x="31" y="46" width="6" height="10" rx="2" fill="#059669"/>
+        <rect x="48" y="46" width="6" height="10" rx="2" fill="#059669"/>
+        <!-- head -->
+        <path d="M43 20c0-8 6-14 15-14h14c9 0 15 6 15 15v12H43V20Z" fill="#34D399"/>
+        <path d="M49 10 46 3l10 5M71 8l7-6 1 11" fill="#10B981" stroke="#10B981" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="62" cy="19" rx="5" ry="6" fill="white"/>
+        <ellipse cx="76" cy="19" rx="5" ry="6" fill="white"/>
+        <circle cx="64" cy="20" r="2.5" fill="#172033"/>
+        <circle cx="78" cy="20" r="2.5" fill="#172033"/>
+        <path d="M67 29c5 4 10 4 14 0" stroke="#F472B6" stroke-width="3" stroke-linecap="round"/>
+      </g>
 
-  <rect x="665" y="125" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="685" y="125" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="705" y="125" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="685" y="145" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="705" y="145" width="14" height="14" rx="3" fill="#F472B6" />
+      <g class="chick-one" transform="translate(91 105)">
+        <ellipse cx="18" cy="20" rx="16" ry="13" fill="#FDE047"/>
+        <circle cx="18" cy="10" r="11" fill="#FEF08A"/>
+        <path d="M15 0 18-6l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="22" cy="9" r="2" fill="#172033"/>
+        <path d="m28 12 8 3-8 4" fill="#FB923C"/>
+        <path d="M12 31v6M22 31v6" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
+        <path d="M3 19 0 14M5 25l-5 2" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
+      </g>
 
-  
-  <rect x="205" y="85" width="14" height="14" rx="3" fill="#BFDBFE" />
-  <rect x="225" y="85" width="14" height="14" rx="3" fill="#F9A8D4" />
-  <rect x="545" y="85" width="14" height="14" rx="3" fill="#FBCFE8" />
-  <rect x="565" y="85" width="14" height="14" rx="3" fill="#93C5FD" />
-  <rect x="565" y="65" width="14" height="14" rx="3" fill="#F9A8D4" />
-
-  
-  <g class="runner-group">
-    
-    
-    <g class="lizard-hop" transform="translate(0, 48)">
-      
-      <rect x="4" y="34" width="6" height="6" fill="#34D399" />
-      <rect x="10" y="38" width="8" height="6" fill="#34D399" />
-      <rect x="18" y="32" width="18" height="14" rx="2" fill="#34D399" />
-      
-      <rect x="20" y="30" width="4" height="4" fill="#059669" />
-      <rect x="26" y="30" width="4" height="4" fill="#059669" />
-      
-      <rect x="24" y="14" width="22" height="18" rx="3" fill="#34D399" />
-      
-      <rect x="30" y="10" width="7" height="7" rx="2" fill="#FFFFFF" />
-      <rect x="33" y="12" width="3" height="3" fill="#111827" />
-      <rect x="39" y="10" width="7" height="7" rx="2" fill="#FFFFFF" />
-      <rect x="42" y="12" width="3" height="3" fill="#111827" />
-      
-      <rect x="36" y="23" width="10" height="5" fill="#F472B6" />
-      
-      <rect x="38" y="34" width="7" height="4" fill="#10B981" />
-      <rect x="20" y="46" width="5" height="6" fill="#059669" />
-      <rect x="30" y="46" width="5" height="6" fill="#059669" />
+      <g class="chick-two" transform="translate(128 110) scale(.82)">
+        <ellipse cx="18" cy="20" rx="16" ry="13" fill="#FDE047"/>
+        <circle cx="18" cy="10" r="11" fill="#FEF08A"/>
+        <path d="M15 0 18-6l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="22" cy="9" r="2" fill="#172033"/>
+        <path d="m28 12 8 3-8 4" fill="#FB923C"/>
+        <path d="M12 31v6M22 31v6" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
+      </g>
     </g>
 
-    
-    <g class="chick1-hop" transform="translate(72, 68)">
-      <rect x="4" y="12" width="16" height="14" rx="3" fill="#FDE047" />
-      <rect x="6" y="4" width="13" height="10" rx="2" fill="#FEF08A" />
-      <rect x="14" y="7" width="2" height="2" fill="#111827" />
-      <rect x="19" y="9" width="4" height="3" fill="#FB923C" />
-      <rect x="8" y="26" width="2" height="5" fill="#FB923C" />
-      <rect x="14" y="26" width="2" height="5" fill="#FB923C" />
-    </g>
-
-    
-    <g class="chick2-hop" transform="translate(104, 68)">
-      <rect x="4" y="12" width="16" height="14" rx="3" fill="#FDE047" />
-      <rect x="6" y="4" width="13" height="10" rx="2" fill="#FEF08A" />
-      <rect x="14" y="7" width="2" height="2" fill="#111827" />
-      <rect x="19" y="9" width="4" height="3" fill="#FB923C" />
-      <rect x="8" y="26" width="2" height="5" fill="#FB923C" />
-      <rect x="14" y="26" width="2" height="5" fill="#FB923C" />
-    </g>
-
+    <path d="M91 96h-10m4-4 6 4-6 4M178 101h-10m4-4 6 4-6 4" stroke="#FF78B7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
   </g>
+  <rect x="5" y="5" width="840" height="180" rx="31" stroke="url(#frame)" stroke-width="5"/>
 </svg>
