@@ -25,5 +25,5 @@
 
 <br/>
 <div align="center">
-  <img src="https://github.com/ssaskyyaa9/ssaskyyaa9/raw/output/github-contribution-grid-snake.svg" alt="chick path animation" />
+  <img src="https://raw.githubusercontent.com/ssaskyyaa9/ssaskyyaa9/output/github-contribution-grid-snake.svg" width="100%" alt="chick path animation" />
 </div>
