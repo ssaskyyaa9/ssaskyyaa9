@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="frame" x1="20" y1="10" x2="830" y2="180" gradientUnits="userSpaceOnUse">
       <stop stop-color="#FF4FA3"/>
-      <stop offset="0.52" stop-color="#C44DFF"/>
+      <stop offset=".52" stop-color="#C44DDF"/>
       <stop offset="1" stop-color="#39C8FF"/>
     </linearGradient>
     <linearGradient id="sky" x1="425" y1="20" x2="425" y2="170" gradientUnits="userSpaceOnUse">
@@ -13,55 +13,36 @@
       <stop stop-color="#FFB5DC"/>
       <stop offset="1" stop-color="#9BDFFF"/>
     </linearGradient>
-    <clipPath id="inside">
-      <rect x="12" y="12" width="826" height="166" rx="25"/>
-    </clipPath>
+    <clipPath id="inside"><rect x="12" y="12" width="826" height="166" rx="25"/></clipPath>
   </defs>
   <style>
-    @keyframes chase {
-      from { transform: translateX(-150px); }
-      to { transform: translateX(900px); }
-    }
-    @keyframes hop {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
-    @keyframes bob {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-4px); }
-    }
+    @keyframes chase { from { transform: translateX(-150px); } to { transform: translateX(900px); } }
     .runner { animation: chase 11s linear infinite; }
-    .tom { animation: hop .42s ease-in-out infinite; }
-    .chick-one { animation: bob .34s ease-in-out infinite; }
-    .chick-two { animation: bob .34s ease-in-out .16s infinite; }
-    @media (prefers-reduced-motion: reduce) {
-      .runner, .tom, .chick-one, .chick-two { animation: none; }
-      .runner { transform: translateX(250px); }
-    }
+    @media (prefers-reduced-motion: reduce) { .runner { animation: none; transform: translateX(250px); } }
   </style>
-
   <rect x="5" y="5" width="840" height="180" rx="31" fill="url(#frame)"/>
   <rect x="11" y="11" width="828" height="168" rx="26" fill="white"/>
   <g clip-path="url(#inside)">
     <rect x="12" y="12" width="826" height="166" fill="url(#sky)"/>
-
     <circle cx="106" cy="53" r="18" fill="#FFE17A" opacity=".8"/>
     <path d="M106 25v-8M106 89v-8M78 53h-8M142 53h-8M86 33l-6-6M132 79l-6-6M126 33l6-6M80 79l6-6" stroke="#FFC94D" stroke-width="3" stroke-linecap="round" opacity=".8"/>
     <path d="M685 49l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8ZM755 78l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#C084FC" opacity=".8"/>
     <path d="M231 55l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5ZM584 37l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#FF78B7" opacity=".85"/>
-
     <path d="M12 133c120-14 208 7 321-2 128-10 223-9 339 0 63 5 115-4 166-8v55H12v-45Z" fill="#DDF8E9"/>
     <path d="M12 148c128-10 236 4 366-2 153-8 289-1 460-8v41H12v-31Z" fill="url(#ground)" opacity=".72"/>
     <path d="M12 154h826" stroke="#F9A8D4" stroke-width="3" stroke-dasharray="3 13" stroke-linecap="round" opacity=".9"/>
-
     <g class="runner">
-      <g class="tom" transform="translate(0 82)">
-        <!-- tail and body -->
+      <!-- Ground shadows keep the characters visually planted on the path. -->
+      <ellipse cx="53" cy="153" rx="34" ry="3" fill="#577A8A" opacity=".18"/>
+      <ellipse cx="109" cy="153" rx="22" ry="2.5" fill="#577A8A" opacity=".16"/>
+      <ellipse cx="143" cy="153" rx="18" ry="2" fill="#577A8A" opacity=".14"/>
+      <g class="tom" transform="translate(0 96)">
+        <!-- Tail and body -->
         <path d="M25 42C12 42 8 34 15 29c4-3 9 0 12 4" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
         <rect x="24" y="31" width="31" height="19" rx="8" fill="#34D399"/>
         <rect x="31" y="46" width="6" height="10" rx="2" fill="#059669"/>
         <rect x="48" y="46" width="6" height="10" rx="2" fill="#059669"/>
-        <!-- head -->
+        <!-- Head -->
         <path d="M43 20c0-8 6-14 15-14h14c9 0 15 6 15 15v12H43V20Z" fill="#34D399"/>
         <path d="M49 10 46 3l10 5M71 8l7-6 1 11" fill="#10B981" stroke="#10B981" stroke-width="3" stroke-linejoin="round"/>
         <ellipse cx="62" cy="19" rx="5" ry="6" fill="white"/>
@@ -70,8 +51,7 @@
         <circle cx="78" cy="20" r="2.5" fill="#172033"/>
         <path d="M67 29c5 4 10 4 14 0" stroke="#F472B6" stroke-width="3" stroke-linecap="round"/>
       </g>
-
-      <g class="chick-one" transform="translate(91 105)">
+      <g class="chicken-one" transform="translate(91 115)">
         <ellipse cx="18" cy="20" rx="16" ry="13" fill="#FDE047"/>
         <circle cx="18" cy="10" r="11" fill="#FEF08A"/>
         <path d="M15 0 18-6l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
@@ -80,8 +60,7 @@
         <path d="M12 31v6M22 31v6" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
         <path d="M3 19 0 14M5 25l-5 2" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
       </g>
-
-      <g class="chick-two" transform="translate(128 110) scale(.82)">
+      <g class="chicken-two" transform="translate(128 122) scale(.82)">
         <ellipse cx="18" cy="20" rx="16" ry="13" fill="#FDE047"/>
         <circle cx="18" cy="10" r="11" fill="#FEF08A"/>
         <path d="M15 0 18-6l4 6 5-4 1 8" fill="#FACC15" stroke="#FACC15" stroke-width="2" stroke-linejoin="round"/>
@@ -89,9 +68,8 @@
         <path d="m28 12 8 3-8 4" fill="#FB923C"/>
         <path d="M12 31v6M22 31v6" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
       </g>
+      <path d="M91 96h-10m4-4 6 4-6 4M178 101h-10m4-4 6 4-6 4" stroke="#FF78B7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
     </g>
-
-    <path d="M91 96h-10m4-4 6 4-6 4M178 101h-10m4-4 6 4-6 4" stroke="#FF78B7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
   </g>
   <rect x="5" y="5" width="840" height="180" rx="31" stroke="url(#frame)" stroke-width="5"/>
 </svg>
